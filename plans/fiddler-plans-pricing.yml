@@ -1,0 +1,115 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.telerik.com/purchase/fiddler
+sources:
+- https://www.telerik.com/purchase/fiddler
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T161713
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Lite
+published: true
+note: Subscription per-seat pricing with annual/monthly options; volume discounts for 50+ licenses via
+  sales contact.
+plan_count: 5
+currency: USD
+plans:
+- name: Lite (annual)
+  price_text: $ 7 per user/month, billed annually
+  price: 7
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: Essential feature access; Basic Support 72h response time, 5 tickets per user, per year;
+    Max 10 licenses per purchase
+- name: Lite (monthly)
+  price_text: $ 10 per user/month, billed monthly
+  price: 10
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: Basic Support 72h response time, 1 ticket per user, per month
+- name: Pro (annual)
+  price_text: $ 13 per user/month, billed annually
+  price: 13
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: Full feature access, Rules, Team collaboration; Lite Support 10 tickets per user, per
+    year
+- name: Pro (monthly)
+  price_text: $ 19 per user/month, billed monthly
+  price: 19
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: Lite Support 72h response time, 1 ticket per user, per month
+- name: Enterprise
+  price_text: $ 37 per user/month, billed annually
+  price: 37
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: Everything in Pro, Offline mode, SSO, managed configuration; Priority Support 24h, Unlimited
+    tickets; Annual subscription only
+rate_limit_statements:
+- 5 tickets per user, per year
+- 1 ticket per user, per month
+- 10 tickets per user, per year
+- Unlimited tickets
+- Max Number of Licenses per Purchase 10 Unlimited Unlimited
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Lite (annual)
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Lite (monthly)
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Pro (annual)
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Pro (monthly)
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
