@@ -66,7 +66,7 @@ rate_limit_statements:
 - Unlimited tickets
 - Max Number of Licenses per Purchase 10 Unlimited Unlimited
 x-canonical:
-  generated: '2026-11-01'
+  generated: '2026-11-02'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - seat
