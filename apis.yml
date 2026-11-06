@@ -41,7 +41,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-02'
+  generated: '2026-11-06'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/fiddler.png
 tags:
@@ -149,7 +149,6 @@ apis:
       Fiddler Everywhere, with commercial use unsupported after 2026-09-17.
     humanURL: https://www.telerik.com/fiddler/fiddler-classic
     tags:
-      - FreeTool
       - HTTP Debugging
       - Traffic Logging
       - Windows
