@@ -41,7 +41,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/fiddler.png
 tags:
@@ -287,6 +287,10 @@ common:
     url: https://twitter.com/telerik
   - type: Videos
     url: https://www.youtube.com/c/progresssw
+  - type: DeprecationSchedule
+    url: deprecation/fiddler-deprecation-policy.yml
+  - type: DataProcessing
+    url: privacy/fiddler-privacy-policy.yml
 maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
